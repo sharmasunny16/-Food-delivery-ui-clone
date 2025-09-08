@@ -1,5 +1,6 @@
 # 🍴 Food-Delivery-UI-Clone
-A simple **Zomato UI Clone** built using **HTML and CSS**.
+A simple **Food Delivery App UI** built using **HTML and CSS**.  
+> ⚠️ Note: This project is for **educational purposes only**. It is **not affiliated with any brand**.
 
 ## 🚀 Features
 - Responsive design
