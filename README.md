@@ -1,5 +1,5 @@
 # 🍴 Food-Delivery-UI-Clone
-A simple **Zomato UI Clone** built using **HTML, CSS, and JavaScript**.
+A simple **Zomato UI Clone** built using **HTML and CSS**.
 
 ## 🚀 Features
 - Responsive design
@@ -9,4 +9,4 @@ A simple **Zomato UI Clone** built using **HTML, CSS, and JavaScript**.
 ## 💻 Installation
 1. Clone the repository
 ```bash
-git clone https://github.com/sharmasunny16/zomato-ui-clone.git
+git clone https://github.com/sharmasunny16/Food-Delivery-UI-Clone.git
