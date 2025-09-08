@@ -1,5 +1,4 @@
-# 🍴 Zomato UI Clone
-
+# 🍴 Food-Delivery-UI-Clone
 A simple **Zomato UI Clone** built using **HTML, CSS, and JavaScript**.
 
 ## 🚀 Features
